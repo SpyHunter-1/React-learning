@@ -1,6 +1,0 @@
-{
-  "dependencies": {
-    "browser-router": "^0.2.0",
-    "react-router-dom": "^7.18.7"
-  }
-}
